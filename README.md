@@ -16,7 +16,8 @@ A modular, production-quality Python 3.12+ command-line utility (`orion-dl`) for
 - **Subtitles (`subtitles`)**: List manual and automatic subtitle languages and download/convert to `srt` or `vtt`.
 - **Thumbnails (`thumbnail`)**: Download video thumbnails using async HTTPX with safe filename handling.
 - **Download History (`history`)**: Local SQLite tracking (`orion_history.db`) with `history` and `history clear`.
-- **Interactive Beginner Mode**: Run `orion-dl` with no arguments (or double-click `orion-dl.exe`) for a guided menu.
+- **Desktop GUI (`orion-gui` / `Orion-UI.exe`)**: Modern dark-mode CustomTkinter desktop interface with thumbnail previews, selectable quality/codec table, live progress bar, playlist/subtitle/history/settings views, and keyboard shortcuts.
+- **Interactive Beginner Mode**: Run `orion-dl` with no arguments (or double-click `orion-dl.exe`) for a guided CLI menu.
 - **Diagnostics & Updates (`doctor`, `update-check`)**: Check Python, `yt-dlp`, FFmpeg, JS runtime, configuration, and PyPI updates.
 
 ---

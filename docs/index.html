@@ -33,25 +33,25 @@
   <main id="top">
     <section class="hero">
       <div class="container">
-        <div class="version-pill">v1.0.1 &bull; Open Source MIT License &bull; Local Desktop CLI</div>
+        <div class="version-pill">v1.1.0 &bull; Open Source MIT License &bull; Desktop GUI &amp; CLI</div>
         <h1>
           <span class="gradient-text">Orion Media Utility</span><br />
-          Clean, Modular CLI for Permitted Media
+          Desktop GUI &amp; Modular CLI for Permitted Media
         </h1>
         <p class="hero-subtitle">
-          Inspect metadata, extract audio with FFmpeg, manage playlists and subtitles, and track local download history from an interactive menu or scriptable command line. Runs 100% locally on your machine.
+          Use the modern dark-mode Desktop App (<code>Orion-UI.exe</code>) with an animated percentage loader, or script everything from the terminal (<code>orion-dl</code>). Runs 100% locally with FFmpeg &amp; SQLite history.
         </p>
 
         <div class="cta-group">
           <a
             class="btn btn-primary"
-            href="https://github.com/sndpbag/orion-youtube-downloader/releases/download/v1.0.1/Orion-Setup-1.0.1.exe"
+            href="https://github.com/sndpbag/orion-youtube-downloader/releases/download/v1.1.0/Orion-Setup-1.1.0.exe"
           >
-            Download Windows Setup (v1.0.1)
+            Download Windows Setup (v1.1.0)
           </a>
           <a
             class="btn btn-secondary"
-            href="https://github.com/sndpbag/orion-youtube-downloader/releases/tag/v1.0.1"
+            href="https://github.com/sndpbag/orion-youtube-downloader/releases/tag/v1.1.0"
             target="_blank"
             rel="noopener"
           >
@@ -59,7 +59,7 @@
           </a>
           <a
             class="btn btn-secondary"
-            href="https://pypi.org/project/orion-youtube-downloader/1.0.1/"
+            href="https://pypi.org/project/orion-youtube-downloader/1.1.0/"
             target="_blank"
             rel="noopener"
           >
@@ -156,22 +156,22 @@ Select an option [0/1/2/3/4/5/6/7/8] (1):</pre>
 
           <div id="tab-setup" class="tab-panel active">
             <p>
-              Recommended for non-technical Windows users. Bundles <code>orion-dl.exe</code>, Python runtime, <code>ffmpeg.exe</code>, and <code>ffprobe.exe</code> and automatically updates your user <code>PATH</code>.
+              Recommended for non-technical Windows users. Bundles the <strong>Desktop GUI</strong> (<code>Orion-UI.exe</code>), CLI (<code>orion-dl.exe</code>), Python runtime, <code>ffmpeg.exe</code>, and <code>ffprobe.exe</code> with a Desktop shortcut and automatic <code>PATH</code> setup.
             </p>
             <p>
               <a
                 class="btn btn-primary"
-                href="https://github.com/sndpbag/orion-youtube-downloader/releases/download/v1.0.1/Orion-Setup-1.0.1.exe"
+                href="https://github.com/sndpbag/orion-youtube-downloader/releases/download/v1.1.0/Orion-Setup-1.1.0.exe"
               >
-                Download Orion-Setup-1.0.1.exe (88.7 MB)
+                Download Orion-Setup-1.1.0.exe (134.7 MB)
               </a>
             </p>
             <div class="hash-row">
               <strong>SHA-256:</strong>
-              <span class="hash-code">F83DFA8D8DB6B37DBBC6BC272A847ED697B166F8AFDE21A1C5F6DA1B1E31459B</span>
+              <span class="hash-code">0E001930E9E037483997B0D020AF082C03A8F8F9A8F454A737C6CAC6449322AE</span>
               <button
                 class="copy-btn"
-                data-copy="F83DFA8D8DB6B37DBBC6BC272A847ED697B166F8AFDE21A1C5F6DA1B1E31459B"
+                data-copy="0E001930E9E037483997B0D020AF082C03A8F8F9A8F454A737C6CAC6449322AE"
               >
                 Copy Hash
               </button>
@@ -180,22 +180,38 @@ Select an option [0/1/2/3/4/5/6/7/8] (1):</pre>
 
           <div id="tab-portable" class="tab-panel">
             <p>
-              Standalone single-file executable (Python bundled inside; requires FFmpeg on <code>PATH</code> for audio conversion and HD muxing).
+              Standalone single-file executables (Python bundled inside; requires FFmpeg on <code>PATH</code> for audio conversion and HD muxing).
             </p>
-            <p>
+            <div class="cta-group" style="justify-content: flex-start; margin-bottom: 0.75rem;">
+              <a
+                class="btn btn-primary"
+                href="https://github.com/sndpbag/orion-youtube-downloader/releases/download/v1.1.0/Orion-UI.exe"
+              >
+                Download Orion-UI.exe (Desktop GUI, 36.2 MB)
+              </a>
               <a
                 class="btn btn-secondary"
-                href="https://github.com/sndpbag/orion-youtube-downloader/releases/download/v1.0.1/orion-dl.exe"
+                href="https://github.com/sndpbag/orion-youtube-downloader/releases/download/v1.1.0/orion-dl.exe"
               >
-                Download orion-dl.exe (25.8 MB)
+                Download orion-dl.exe (CLI, 36.1 MB)
               </a>
-            </p>
+            </div>
             <div class="hash-row">
-              <strong>SHA-256:</strong>
-              <span class="hash-code">3440E483EC1FD1FF1F2F15E47A42E406FF2B55580E33E60005FC862569103196</span>
+              <strong>Orion-UI.exe SHA-256:</strong>
+              <span class="hash-code">9E5C0554685954C2FF67E684582F934770F01B2469E9596E585EB93024E1D22A</span>
               <button
                 class="copy-btn"
-                data-copy="3440E483EC1FD1FF1F2F15E47A42E406FF2B55580E33E60005FC862569103196"
+                data-copy="9E5C0554685954C2FF67E684582F934770F01B2469E9596E585EB93024E1D22A"
+              >
+                Copy Hash
+              </button>
+            </div>
+            <div class="hash-row">
+              <strong>orion-dl.exe SHA-256:</strong>
+              <span class="hash-code">B40DBF3FA75839837818FF4A352B95B8DB379BC418DDFE7CFD44C03E0E5F42A4</span>
+              <button
+                class="copy-btn"
+                data-copy="B40DBF3FA75839837818FF4A352B95B8DB379BC418DDFE7CFD44C03E0E5F42A4"
               >
                 Copy Hash
               </button>
@@ -203,10 +219,14 @@ Select an option [0/1/2/3/4/5/6/7/8] (1):</pre>
           </div>
 
           <div id="tab-pip" class="tab-panel">
-            <p>For developers with Python 3.12+ and FFmpeg installed:</p>
+            <p>For developers with Python 3.12+ and FFmpeg installed (includes both <code>orion-gui</code> and <code>orion-dl</code>):</p>
             <div class="code-box">
-              <code>pip install orion-youtube-downloader</code>
-              <button class="copy-btn" data-copy="pip install orion-youtube-downloader">Copy</button>
+              <code>pip install -U orion-youtube-downloader</code>
+              <button class="copy-btn" data-copy="pip install -U orion-youtube-downloader">Copy</button>
+            </div>
+            <div class="code-box">
+              <code>orion-gui</code>
+              <button class="copy-btn" data-copy="orion-gui">Copy</button>
             </div>
             <div class="code-box">
               <code>orion-dl doctor</code>
@@ -244,6 +264,10 @@ Select an option [0/1/2/3/4/5/6/7/8] (1):</pre>
 
         <div class="cards-grid">
           <article class="card">
+            <h3>Desktop GUI &amp; Live % Loader</h3>
+            <p>Modern dark-mode CustomTkinter window with thumbnail preview, format selector, animated circular % progress ring, and keyboard shortcuts.</p>
+          </article>
+          <article class="card">
             <h3>Metadata &amp; Format Inspection</h3>
             <p>View verified resolutions, video/audio codecs, duration, channel info, and estimated file sizes before downloading.</p>
           </article>
@@ -252,12 +276,8 @@ Select an option [0/1/2/3/4/5/6/7/8] (1):</pre>
             <p>Extract and convert authorized audio to MP3, M4A, or WAV with selectable bitrates (64k–320k) and metadata tags.</p>
           </article>
           <article class="card">
-            <h3>HTTP Range Resume &amp; Integrity</h3>
-            <p>Safe <code>.part</code> file handling, ETag/Last-Modified validation, exponential backoff retries, and SHA-256 verification.</p>
-          </article>
-          <article class="card">
-            <h3>Playlists, Subtitles &amp; History</h3>
-            <p>Batch playlist selection with duplicate skipping, SRT/VTT subtitle conversion, thumbnails, and local SQLite history.</p>
+            <h3>HTTP Range Resume &amp; History</h3>
+            <p>Safe <code>.part</code> file handling, ETag validation, exponential backoff retries, SHA-256 verification, and local SQLite history.</p>
           </article>
         </div>
       </div>
@@ -363,8 +383,8 @@ Select an option [0/1/2/3/4/5/6/7/8] (1):</pre>
       <span>&copy; 2026 Orion Media Utility Contributors &bull; MIT License</span>
       <div class="footer-links">
         <a href="https://github.com/sndpbag/orion-youtube-downloader" target="_blank" rel="noopener">Source Repository</a>
-        <a href="https://github.com/sndpbag/orion-youtube-downloader/releases/tag/v1.0.1" target="_blank" rel="noopener">Releases</a>
-        <a href="https://pypi.org/project/orion-youtube-downloader/1.0.1/" target="_blank" rel="noopener">PyPI</a>
+        <a href="https://github.com/sndpbag/orion-youtube-downloader/releases/tag/v1.1.0" target="_blank" rel="noopener">Releases</a>
+        <a href="https://pypi.org/project/orion-youtube-downloader/1.1.0/" target="_blank" rel="noopener">PyPI</a>
         <a href="https://github.com/sndpbag/orion-youtube-downloader/blob/main/THIRD_PARTY_NOTICES.txt" target="_blank" rel="noopener">Third-Party Notices</a>
       </div>
     </div>

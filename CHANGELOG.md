@@ -5,6 +5,14 @@ All notable changes to **Orion YouTube Downloader (OYD)** will be documented in 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] - 2026-12-14
+
+### Added
+- Full dark-mode CustomTkinter desktop GUI (`orion-gui` / `Orion-UI.exe`) with sidebar navigation (`Home`, `Download`, `Audio (MP3)`, `Playlist`, `Subtitles (CC)`, `Thumbnail`, `History`, `Settings`, `Help`), thumbnail preview, selectable format table, download options, live progress bar, and keyboard shortcuts.
+- Standalone windowed GUI build script (`scripts/build_gui_exe.ps1`).
+- Optional `view_count`, `upload_date`, and `channel_follower_count` fields on `VideoInfo`.
+- Updated All-in-One Windows installer (`Orion-Setup-1.1.0.exe`) bundling both Desktop GUI (`Orion-UI.exe`) and CLI (`orion-dl.exe`) plus FFmpeg/FFprobe with Desktop & Start Menu shortcuts.
+
 ## [1.0.1] - 2026-12-14
 
 ### Changed

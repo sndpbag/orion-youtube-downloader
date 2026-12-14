@@ -126,11 +126,17 @@ def parse_video_info(raw: dict[str, Any], fallback_url: str = "") -> VideoInfo:
         if isinstance(last_thumb, dict):
             thumbnail = last_thumb.get("url")
 
+    upload_date_raw = raw.get("upload_date")
+    upload_date = str(upload_date_raw) if upload_date_raw else None
+
     return VideoInfo(
         video_id=video_id,
         title=title,
         channel=channel,
         duration=_safe_int(raw.get("duration")),
+        view_count=_safe_int(raw.get("view_count")),
+        upload_date=upload_date,
+        channel_follower_count=_safe_int(raw.get("channel_follower_count")),
         description=str(raw.get("description") or ""),
         thumbnail_url=str(thumbnail) if thumbnail else None,
         webpage_url=webpage_url,

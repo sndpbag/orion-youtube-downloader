@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "orion-youtube-downloader"
-version = "1.0.1"
+version = "1.1.0"
 description = "A modular, production-quality CLI utility for inspecting and downloading permitted YouTube media using yt-dlp, HTTPX, FFmpeg, Typer, and Rich."
 readme = "README.md"
 license = { file = "LICENSE" }
@@ -32,6 +32,8 @@ dependencies = [
     "httpx>=0.27.0",
     "pydantic>=2.7.0",
     "yt-dlp>=2025.1.0",
+    "customtkinter>=5.2.2",
+    "pillow>=10.0.0",
 ]
 
 [project.optional-dependencies]
@@ -48,6 +50,7 @@ build = [
 
 [project.scripts]
 orion-dl = "orion_downloader.cli:main"
+orion-gui = "orion_downloader.gui.app:main"
 
 [project.urls]
 Homepage = "https://github.com/sndpbag/orion-youtube-downloader"
@@ -86,8 +89,12 @@ warn_unused_configs = true
 plugins = ["pydantic.mypy"]
 
 [[tool.mypy.overrides]]
-module = ["yt_dlp", "yt_dlp.*"]
+module = ["yt_dlp", "yt_dlp.*", "customtkinter"]
 ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["orion_downloader.gui.*"]
+disallow_subclassing_any = false
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"

@@ -45,6 +45,9 @@ class VideoInfo(BaseModel):
     title: str
     channel: str = "Unknown"
     duration: int | None = None
+    view_count: int | None = None
+    upload_date: str | None = None
+    channel_follower_count: int | None = None
     description: str = ""
     thumbnail_url: str | None = None
     webpage_url: str
