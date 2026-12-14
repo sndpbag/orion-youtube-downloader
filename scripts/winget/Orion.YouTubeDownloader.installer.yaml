@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.6.0.schema.json
+PackageIdentifier: Orion.YouTubeDownloader
+PackageVersion: 1.0.0
+InstallerType: portable
+Commands:
+  - orion-dl
+Dependencies:
+  PackageDependencies:
+    - PackageIdentifier: Gyan.FFmpeg
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/orion-project/orion-youtube-downloader/releases/download/v1.0.0/orion-dl.exe
+    InstallerSha256: REPLACE_WITH_ACTUAL_SHA256_FROM_RELEASE_BUILD
+ManifestType: installer
+ManifestVersion: 1.6.0
