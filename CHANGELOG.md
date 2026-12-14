@@ -5,6 +5,15 @@ All notable changes to **Orion YouTube Downloader (OYD)** will be documented in 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.1] - 2026-12-14
+
+### Changed
+- Updated project repository URLs, documentation, and winget manifests for `sndpbag/orion-youtube-downloader`.
+- Updated Inno Setup script (`scripts/orion.iss`) to build an All-in-One Windows installer bundling `orion-dl.exe`, `ffmpeg.exe`, and `ffprobe.exe`.
+
+### Added
+- `THIRD_PARTY_NOTICES.txt` documenting licenses for bundled open-source components.
+
 ## [1.0.0] - 2026-12-14
 
 ### Added

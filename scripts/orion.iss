@@ -1,10 +1,14 @@
 ; Inno Setup Script Template for Orion YouTube Downloader (OYD)
 ; Requires Inno Setup 6+ and dist\orion-dl.exe built via scripts\build_exe.ps1
+; Bundles FFmpeg & FFprobe for a zero-dependency All-in-One Windows installer.
 
 #define MyAppName "Orion YouTube Downloader"
-#define MyAppVersion "1.0.0"
+#define MyAppVersion "1.0.1"
 #define MyAppPublisher "Orion Contributors"
 #define MyAppExeName "orion-dl.exe"
+#ifndef FFmpegDir
+  #define FFmpegDir "C:\ffmpeg\bin"
+#endif
 
 [Setup]
 AppId={{8D6B4F9E-4C12-4F4B-9C4D-7F12E9B8C011}
@@ -15,14 +19,19 @@ DefaultDirName={localappdata}\Programs\OrionDownloader
 DefaultGroupName={#MyAppName}
 PrivilegesRequired=lowest
 ChangesEnvironment=yes
+LicenseFile=..\LICENSE
 OutputDir=..\dist
 OutputBaseFilename=Orion-Setup-{#MyAppVersion}
-Compression=lzma
+Compression=lzma2/fast
 SolidCompression=yes
 WizardStyle=modern
 
 [Files]
 Source: "..\dist\orion-dl.exe"; DestDir: "{app}"; Flags: ignoreversion
+Source: "{#FFmpegDir}\ffmpeg.exe"; DestDir: "{app}"; Flags: ignoreversion
+Source: "{#FFmpegDir}\ffprobe.exe"; DestDir: "{app}"; Flags: ignoreversion
+Source: "..\LICENSE"; DestDir: "{app}"; Flags: ignoreversion
+Source: "..\THIRD_PARTY_NOTICES.txt"; DestDir: "{app}"; Flags: ignoreversion
 
 [Icons]
 Name: "{group}\Orion YouTube Downloader"; Filename: "{app}\{#MyAppExeName}"

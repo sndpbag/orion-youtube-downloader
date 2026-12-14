@@ -39,9 +39,14 @@ Test it directly without activating `.venv`:
 .\dist\orion-dl.exe doctor
 ```
 
-## Creating a One-Click Installer (`Orion-Setup.exe`)
+## Creating an All-in-One Installer (`Orion-Setup-1.0.1.exe`)
+
+The Inno Setup script (`scripts\orion.iss`) builds an All-in-One Windows installer bundling `orion-dl.exe`, `ffmpeg.exe`, and `ffprobe.exe` (so end users do not need Python or FFmpeg installed separately).
 
 1. Install [Inno Setup 6](https://jrsoftware.org/isinfo.php).
 2. Run `.\scripts\build_exe.ps1` first so `dist\orion-dl.exe` exists.
-3. Compile `scripts\orion.iss` using Inno Setup Compiler (`ISCC.exe scripts\orion.iss`).
-4. The resulting installer (`dist\Orion-Setup.exe`) installs `orion-dl.exe` and adds it to the user's `PATH`.
+3. Ensure FFmpeg binaries exist in `C:\ffmpeg\bin` (or override with `/DFFmpegDir="C:\path\to\ffmpeg\bin"`):
+   ```powershell
+   & "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe" scripts\orion.iss
+   ```
+4. The resulting installer (`dist\Orion-Setup-1.0.1.exe`) installs `orion-dl.exe`, `ffmpeg.exe`, and `ffprobe.exe` and adds the install folder to the user's `PATH`.

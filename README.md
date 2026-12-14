@@ -90,7 +90,7 @@ pip install orion-youtube-downloader
 
 ### Option 4: From Source (Development)
 ```powershell
-git clone https://github.com/orion-project/orion-youtube-downloader.git
+git clone https://github.com/sndpbag/orion-youtube-downloader.git
 cd orion-youtube-downloader
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1

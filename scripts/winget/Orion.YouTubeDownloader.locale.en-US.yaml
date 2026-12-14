@@ -1,10 +1,10 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.6.0.schema.json
 PackageIdentifier: Orion.YouTubeDownloader
-PackageVersion: 1.0.0
+PackageVersion: 1.0.1
 PackageLocale: en-US
 Publisher: Orion Contributors
 PackageName: Orion YouTube Downloader
-PackageUrl: https://github.com/orion-project/orion-youtube-downloader
+PackageUrl: https://github.com/sndpbag/orion-youtube-downloader
 License: MIT
 ShortDescription: Modular CLI utility for inspecting and downloading permitted YouTube media.
 Description: >-

@@ -1,0 +1,24 @@
+THIRD-PARTY SOFTWARE NOTICES AND INFORMATION
+Orion YouTube Downloader (OYD)
+
+The standalone Windows installer of Orion YouTube Downloader bundles or
+depends upon the following open-source components:
+
+1. FFmpeg & FFprobe (gyan.dev essentials build)
+   - License: GNU General Public License v3.0 (GPLv3) / LGPL
+   - Project & Source Code: https://ffmpeg.org/
+   - Windows Builds: https://www.gyan.dev/ffmpeg/builds/
+
+2. yt-dlp
+   - License: The Unlicense (Public Domain)
+   - Project & Source Code: https://github.com/yt-dlp/yt-dlp
+
+3. Python Runtime
+   - License: Python Software Foundation License (PSFL)
+   - Project: https://www.python.org/
+
+4. Typer, Rich, HTTPX, Pydantic
+   - Typer: MIT License (https://github.com/fastapi/typer)
+   - Rich: MIT License (https://github.com/Textualize/rich)
+   - HTTPX: BSD 3-Clause License (https://github.com/encode/httpx)
+   - Pydantic: MIT License (https://github.com/pydantic/pydantic)
