@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orion Media Utility (orion-dl) — Documentation &amp; Releases</title>
+  <meta
+    name="description"
+    content="Official documentation, CLI reference, and release downloads for Orion Media Utility (orion-dl) — an open-source Python CLI for inspecting and processing permitted media."
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="#top" class="brand">
+        <span class="brand-badge">O</span>
+        <span>Orion Media Utility</span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav-links">
+        Menu
+      </button>
+      <nav id="nav-links" class="nav-links">
+        <a href="#install">Install</a>
+        <a href="#features">Features</a>
+        <a href="#commands">CLI Reference</a>
+        <a href="#disclaimer">Legal &amp; Compliance</a>
+        <a href="https://github.com/sndpbag/orion-youtube-downloader" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="version-pill">v1.0.1 &bull; Open Source MIT License &bull; Local Desktop CLI</div>
+        <h1>
+          <span class="gradient-text">Orion Media Utility</span><br />
+          Clean, Modular CLI for Permitted Media
+        </h1>
+        <p class="hero-subtitle">
+          Inspect metadata, extract audio with FFmpeg, manage playlists and subtitles, and track local download history from an interactive menu or scriptable command line. Runs 100% locally on your machine.
+        </p>
+
+        <div class="cta-group">
+          <a
+            class="btn btn-primary"
+            href="https://github.com/sndpbag/orion-youtube-downloader/releases/download/v1.0.1/Orion-Setup-1.0.1.exe"
+          >
+            Download Windows Setup (v1.0.1)
+          </a>
+          <a
+            class="btn btn-secondary"
+            href="https://github.com/sndpbag/orion-youtube-downloader/releases/tag/v1.0.1"
+            target="_blank"
+            rel="noopener"
+          >
+            GitHub Releases
+          </a>
+          <a
+            class="btn btn-secondary"
+            href="https://pypi.org/project/orion-youtube-downloader/1.0.1/"
+            target="_blank"
+            rel="noopener"
+          >
+            PyPI Package
+          </a>
+        </div>
+        <p class="hero-note">
+          All downloads are served directly from GitHub Releases or PyPI. This static page performs zero server-side media downloads.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Interactive Mode &amp; Diagnostics Preview</h2>
+          <p>Run <code>orion-dl</code> with no arguments for a guided menu, or pass subcommands directly in PowerShell / CMD.</p>
+        </div>
+
+        <div class="showcase-grid">
+          <div class="terminal-card">
+            <div class="terminal-top">
+              <div class="dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span>orion-dl (Interactive Menu)</span>
+            </div>
+            <pre class="terminal-body"><span class="t-cyan">ORION YOUTUBE DOWNLOADER</span> <span class="t-dim">v1.0.1</span>
+Main Menu:
+  <span class="t-cyan">1</span>. Download Video (MP4/WebM)
+  <span class="t-cyan">2</span>. Download Audio Only (MP3/M4A/WAV)
+  <span class="t-cyan">3</span>. Inspect Video Information
+  <span class="t-cyan">4</span>. Download Playlist
+  <span class="t-cyan">5</span>. Download Subtitles (SRT/VTT)
+  <span class="t-cyan">6</span>. Download Thumbnail
+  <span class="t-cyan">7</span>. View Download History
+  <span class="t-cyan">8</span>. System Check (Doctor)
+  <span class="t-cyan">0</span>. Exit
+Select an option [0/1/2/3/4/5/6/7/8] (1):</pre>
+          </div>
+
+          <div class="terminal-card">
+            <div class="terminal-top">
+              <div class="dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span>orion-dl doctor</span>
+            </div>
+            <pre class="terminal-body"><span class="t-cyan">ORION YOUTUBE DOWNLOADER</span> <span class="t-dim">v1.0.1</span>
+             System Diagnostics
++----------------------------------------------+
+| Component              | Status | Required   |
+|------------------------+--------+------------|
+| Python Runtime         | <span class="t-green">OK</span>     | Yes        |
+| yt-dlp Engine          | <span class="t-green">OK</span>     | Yes        |
+| FFmpeg                 | <span class="t-green">OK</span>     | Yes        |
+| FFprobe                | <span class="t-green">OK</span>     | Optional   |
+| JS Runtime (Deno/Node) | <span class="t-green">OK</span>     | Optional   |
+| Configuration          | <span class="t-green">OK</span>     | Yes        |
+| Download Directory     | <span class="t-green">OK</span>     | Yes        |
+| SQLite History DB      | <span class="t-green">OK</span>     | Yes        |
++----------------------------------------------+</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="install" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Installation</h2>
+          <p>Choose the setup option that matches your system — no Python required for Windows installers.</p>
+        </div>
+
+        <div class="tabs-wrapper">
+          <div class="tab-buttons" role="tablist">
+            <button class="tab-btn active" data-tab="tab-setup" role="tab" aria-selected="true">
+              Windows All-in-One Setup
+            </button>
+            <button class="tab-btn" data-tab="tab-portable" role="tab" aria-selected="false">
+              Portable EXE
+            </button>
+            <button class="tab-btn" data-tab="tab-pip" role="tab" aria-selected="false">
+              PyPI (Python 3.12+)
+            </button>
+            <button class="tab-btn" data-tab="tab-winget" role="tab" aria-selected="false">
+              winget
+            </button>
+          </div>
+
+          <div id="tab-setup" class="tab-panel active">
+            <p>
+              Recommended for non-technical Windows users. Bundles <code>orion-dl.exe</code>, Python runtime, <code>ffmpeg.exe</code>, and <code>ffprobe.exe</code> and automatically updates your user <code>PATH</code>.
+            </p>
+            <p>
+              <a
+                class="btn btn-primary"
+                href="https://github.com/sndpbag/orion-youtube-downloader/releases/download/v1.0.1/Orion-Setup-1.0.1.exe"
+              >
+                Download Orion-Setup-1.0.1.exe (88.7 MB)
+              </a>
+            </p>
+            <div class="hash-row">
+              <strong>SHA-256:</strong>
+              <span class="hash-code">F83DFA8D8DB6B37DBBC6BC272A847ED697B166F8AFDE21A1C5F6DA1B1E31459B</span>
+              <button
+                class="copy-btn"
+                data-copy="F83DFA8D8DB6B37DBBC6BC272A847ED697B166F8AFDE21A1C5F6DA1B1E31459B"
+              >
+                Copy Hash
+              </button>
+            </div>
+          </div>
+
+          <div id="tab-portable" class="tab-panel">
+            <p>
+              Standalone single-file executable (Python bundled inside; requires FFmpeg on <code>PATH</code> for audio conversion and HD muxing).
+            </p>
+            <p>
+              <a
+                class="btn btn-secondary"
+                href="https://github.com/sndpbag/orion-youtube-downloader/releases/download/v1.0.1/orion-dl.exe"
+              >
+                Download orion-dl.exe (25.8 MB)
+              </a>
+            </p>
+            <div class="hash-row">
+              <strong>SHA-256:</strong>
+              <span class="hash-code">3440E483EC1FD1FF1F2F15E47A42E406FF2B55580E33E60005FC862569103196</span>
+              <button
+                class="copy-btn"
+                data-copy="3440E483EC1FD1FF1F2F15E47A42E406FF2B55580E33E60005FC862569103196"
+              >
+                Copy Hash
+              </button>
+            </div>
+          </div>
+
+          <div id="tab-pip" class="tab-panel">
+            <p>For developers with Python 3.12+ and FFmpeg installed:</p>
+            <div class="code-box">
+              <code>pip install orion-youtube-downloader</code>
+              <button class="copy-btn" data-copy="pip install orion-youtube-downloader">Copy</button>
+            </div>
+            <div class="code-box">
+              <code>orion-dl doctor</code>
+              <button class="copy-btn" data-copy="orion-dl doctor">Copy</button>
+            </div>
+          </div>
+
+          <div id="tab-winget" class="tab-panel">
+            <p>
+              <span class="status-badge">Pending Review</span>
+              Manifest PR submitted at
+              <a
+                href="https://github.com/microsoft/winget-pkgs/pull/506248"
+                target="_blank"
+                rel="noopener"
+              >
+                microsoft/winget-pkgs#506248
+              </a>. Once approved, install with:
+            </p>
+            <div class="code-box">
+              <code>winget install Orion.YouTubeDownloader</code>
+              <button class="copy-btn" data-copy="winget install Orion.YouTubeDownloader">Copy</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Key Capabilities</h2>
+          <p>Built on a decoupled, typed Python 3.12+ architecture with Typer, Rich, HTTPX, Pydantic, FFmpeg, and SQLite.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card">
+            <h3>Metadata &amp; Format Inspection</h3>
+            <p>View verified resolutions, video/audio codecs, duration, channel info, and estimated file sizes before downloading.</p>
+          </article>
+          <article class="card">
+            <h3>FFmpeg Audio Processing</h3>
+            <p>Extract and convert authorized audio to MP3, M4A, or WAV with selectable bitrates (64k–320k) and metadata tags.</p>
+          </article>
+          <article class="card">
+            <h3>HTTP Range Resume &amp; Integrity</h3>
+            <p>Safe <code>.part</code> file handling, ETag/Last-Modified validation, exponential backoff retries, and SHA-256 verification.</p>
+          </article>
+          <article class="card">
+            <h3>Playlists, Subtitles &amp; History</h3>
+            <p>Batch playlist selection with duplicate skipping, SRT/VTT subtitle conversion, thumbnails, and local SQLite history.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="commands" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>CLI Command Reference</h2>
+          <p>Global flags: <code>--version</code>, <code>--help</code>, <code>--quiet</code> (<code>-q</code>), and <code>--verbose</code> (<code>-v</code>).</p>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Command</th>
+                <th>Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>orion-dl</code></td>
+                <td>Launch the interactive guided menu</td>
+              </tr>
+              <tr>
+                <td><code>orion-dl info VIDEO_URL</code></td>
+                <td>Display video metadata, codecs, and available formats</td>
+              </tr>
+              <tr>
+                <td><code>orion-dl download VIDEO_URL --quality 720p --format mp4</code></td>
+                <td>Download permitted video with custom quality, container, or output folder</td>
+              </tr>
+              <tr>
+                <td><code>orion-dl audio VIDEO_URL --format mp3 --bitrate 192k</code></td>
+                <td>Extract and convert audio via FFmpeg (mp3, m4a, wav)</td>
+              </tr>
+              <tr>
+                <td><code>orion-dl playlist info PLAYLIST_URL</code></td>
+                <td>Inspect playlist entries and video IDs</td>
+              </tr>
+              <tr>
+                <td><code>orion-dl playlist download PLAYLIST_URL --items 1,3,5-7</code></td>
+                <td>Batch download selected playlist items with duplicate detection</td>
+              </tr>
+              <tr>
+                <td><code>orion-dl subtitles VIDEO_URL --language en --format srt</code></td>
+                <td>List or download accessible subtitle tracks in SRT or VTT</td>
+              </tr>
+              <tr>
+                <td><code>orion-dl thumbnail VIDEO_URL</code></td>
+                <td>Save the video thumbnail image</td>
+              </tr>
+              <tr>
+                <td><code>orion-dl history</code> / <code>orion-dl history clear</code></td>
+                <td>View or clear SQLite download history</td>
+              </tr>
+              <tr>
+                <td><code>orion-dl config show</code> / <code>set</code> / <code>reset</code></td>
+                <td>View or update persistent JSON configuration</td>
+              </tr>
+              <tr>
+                <td><code>orion-dl doctor</code> / <code>orion-dl update-check</code></td>
+                <td>Verify local dependencies and check PyPI for newer versions</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="disclaimer" class="section">
+      <div class="container">
+        <div class="disclaimer-box">
+          <h2>Legal Notice, Compliance &amp; Disclaimer</h2>
+          <p>
+            Please read the following terms carefully before downloading or using <strong>Orion Media Utility</strong>:
+          </p>
+          <ul>
+            <li>
+              <strong>Static Documentation Only:</strong> This website provides project documentation and links to official release binaries on GitHub Releases and PyPI. It does <strong>not</strong> host, proxy, cache, or perform any server-side media downloads.
+            </li>
+            <li>
+              <strong>Authorized Content Only:</strong> This utility is intended strictly for content you are legally authorized to download — including your own uploaded videos, public-domain works, or Creative Commons&ndash;licensed media.
+            </li>
+            <li>
+              <strong>No Circumvention:</strong> Orion Media Utility does <strong>not</strong> bypass DRM, authentication walls, private video restrictions, or access controls.
+            </li>
+            <li>
+              <strong>User Responsibility:</strong> Users are solely responsible for complying with applicable copyright laws and the Terms of Service of any third-party platform.
+            </li>
+            <li>
+              <strong>Open-Source Components:</strong> Built with <a href="https://github.com/yt-dlp/yt-dlp" target="_blank" rel="noopener">yt-dlp</a> (Unlicense) and <a href="https://ffmpeg.org/" target="_blank" rel="noopener">FFmpeg</a> (GPLv3/LGPL). Released under the <a href="https://github.com/sndpbag/orion-youtube-downloader/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Orion Media Utility Contributors &bull; MIT License</span>
+      <div class="footer-links">
+        <a href="https://github.com/sndpbag/orion-youtube-downloader" target="_blank" rel="noopener">Source Repository</a>
+        <a href="https://github.com/sndpbag/orion-youtube-downloader/releases/tag/v1.0.1" target="_blank" rel="noopener">Releases</a>
+        <a href="https://pypi.org/project/orion-youtube-downloader/1.0.1/" target="_blank" rel="noopener">PyPI</a>
+        <a href="https://github.com/sndpbag/orion-youtube-downloader/blob/main/THIRD_PARTY_NOTICES.txt" target="_blank" rel="noopener">Third-Party Notices</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
